@@ -1,0 +1,16 @@
+{
+  "name": "演示-01.初识 Vika维格表的副本",
+  "description": "",
+  "version": "1.0.0",
+  "main": "main",
+  "input": "src",
+  "output": "out",
+  "schema": {
+    "url": "https://surfer-modelling.cleword.cn/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://surfer.cleword.cn/#/system"
+  },
+  "cover": "https://static.cleword.cn/images/EpusKNBpFgDh5D1EJSN1R.png"
+}
